@@ -1,5 +1,5 @@
-
-Flipkart E-Commerce Product Analysis Using Python
+I could not upload the raw dataset file because its size exceeds GitHub's file upload limit. Instead, I have included the analysis notebook, visualizations, and project documentation. The dataset can be downloaded separately from its original source.
+Flipkart E-Commerce Product Analysis Using Python.
 
 Project Overview
 
