@@ -165,7 +165,41 @@ The SQL version of the analysis is in `sql/queries.sql`.
 
 ## Screenshots
 
-The charts this analysis produces are written to `assets/` when it runs.
+**retail price**
+
+![retail price](assets/retail_price.png)
+
+**product rating**
+
+![product rating](assets/product_rating.png)
+
+**chart 42**
+
+![chart 42](assets/chart_42.png)
+
+**Correlation Matrix**
+
+![Correlation Matrix](assets/correlation_matrix.png)
+
+**Top 10 Brands**
+
+![Top 10 Brands](assets/top_10_brands.png)
+
+**Top Categories**
+
+![Top Categories](assets/top_categories.png)
+
+**Retail Price Distribution**
+
+![Retail Price Distribution](assets/retail_price_distribution.png)
+
+**Rating Distribution**
+
+![Rating Distribution](assets/rating_distribution.png)
+
+**Price vs Rating**
+
+![Price vs Rating](assets/price_vs_rating.png)
 
 ## License
 
