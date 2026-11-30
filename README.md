@@ -142,3 +142,31 @@ Conclusion
 
 This project demonstrates the application of data cleaning, exploratory data analysis, feature engineering, and visualization techniques to derive meaningful business insights from e-commerce data. The findings can support decision-making related to pricing, promotions, product management, and customer experience.
 
+
+---
+
+# Flipkart E-Commerce Product Analysis
+
+## How to Run
+
+```bash
+pip install -r requirements.txt
+# put the dataset in data/
+python src/analysis.py
+```
+
+The SQL version of the analysis is in `sql/queries.sql`.
+
+## Requirements
+
+- Python 3.9+
+- Python, Pandas, NumPy, Matplotlib
+- The package list is in `requirements.txt`.
+
+## Screenshots
+
+The charts this analysis produces are written to `assets/` when it runs.
+
+## License
+
+MIT - see `LICENSE`.
